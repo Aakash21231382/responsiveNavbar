@@ -1,0 +1,52 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: green;
+    color: White;
+    padding: 20px ;
+
+
+}
+.menu-icon{
+    display: none;
+}
+
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+}
+.menu{
+    display: flex;
+    gap: 20px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+
+@media(max-width:768px){
+    .menu{
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: green;
+        flex-direction: column;
+        text-align: center;
+        display: none;
+    }
+    .menu.active{
+    display: flex;
+    }
+    .menu a{
+        padding: 10px 0;
+        border-top: 1px solid black;
+    }
+    .menu-icon{
+        display: block;
+    }
+}
